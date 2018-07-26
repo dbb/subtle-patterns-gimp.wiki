@@ -6,9 +6,13 @@ You need to find the folder in which to install the pattern files. To find this 
 
 We recommend installing the patterns in your personal folder.
 
-Ever since GIMP 2.2, you can install `.png`, `.bmp`, `.gif`, or `.tiff` files as patterns. Not just .pat files.
+Ever since GIMP 2.2, you can install `.png`, `.bmp`, `.gif`, or `.tiff` files as patterns. Not just `.pat` files.
 
 
 # Where to find up-to-date Subtle Patterns
 
-This repo contains some patterns, but not all of them. You can find an up-to-date repository of Subtle Patterns at the official repo: https://github.com/atlemo/SubtlePatterns
+This repo contains some patterns, but not all of them.
+
+The official repo of Subtle Patterns unfortunately also seems out-of-date: https://github.com/atlemo/SubtlePatterns
+
+There is a script that will scrape the website which you can try: https://www.npmjs.com/package/subtlepatterns
